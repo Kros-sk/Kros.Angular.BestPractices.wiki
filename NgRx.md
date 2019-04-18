@@ -1,1 +1,0 @@
-Menežovanie centrálneho state pomocou NgRx
