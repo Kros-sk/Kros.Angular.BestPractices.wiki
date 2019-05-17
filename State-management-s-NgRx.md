@@ -17,7 +17,7 @@ Komponenty sú teda napr. v takejto hierarchii:
     - zoznam položiek v košíku
     - sumár košíka aj **s celkovou cenou**
 
-Chceme zobraziť **celkovú cenu** aktuálne naplneného košíka na dvoch miestach na stránke. Tieto miesta sú ale v hierarchii komponentov naozaj vzdialené. V akutálnom kroku nákupného procesu sme na podstránke Platba a doručenie, tam chceme užívateľovi zobraziť celkovú uhrádzanú cenu. Celkovú cenu tiež zobrazujeme v bočnom košíku, ktorý užívateľ vidí počas všetkých krokov nákupného procesu.
+Chceme zobraziť **celkovú cenu** aktuálne naplneného košíka na dvoch miestach na stránke. Tieto miesta sú ale v hierarchii komponentov naozaj vzdialené.
 
 Aké sú možnosti?
 - vypýtame si obsah košíka aj s celkovou cenou v oboch komponentoch ([informácie o platbe] aj [sumár košíku]) nezávisle. Toto je neefektívne riešenie, lebo zbytočne robíme dva rovnaké requesty na backend.
