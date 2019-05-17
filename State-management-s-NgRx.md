@@ -7,15 +7,15 @@ Zjednodušuje komunikáciu medzi komponentami, umožňuje záskanie kontroly nad
 Predstavme si ukážkovú hierarchiu komponentov v nákupnom košíku nejakého online obchodu. Máme položky v košíku, aktuálne máme pred sebou zobrazený 3. zo 4 krokov nákupného procesu. Stránka od nás chce výber jednej z možností platby, v bočnom paneli stránky zároveň vidíme aktuálny obsah košíka so sumarizáciou. 
 Komponenty sú teda napr. v takejto hierarchii:
 
-- <app komponent>
-  - <stepper krokov nákupného procesu>
-  - <kontajner kroku nákupného procesu - aktuálne komponent Platba a doručenie>
-    - <výber spôsobu doručenia>
-    - <výber spôsobu platby>
-      - <informácie o platbe aj **s celkovou cenou**>
-  - <bočný košík>
-    - <zoznam položiek v košíku>
-    - <sumár košíka aj **s celkovou cenou**>
+- app komponent
+  - stepper krokov nákupného procesu
+  - kontajner kroku nákupného procesu - aktuálne komponent Platba a doručenie
+    - výber spôsobu doručenia
+    - výber spôsobu platby
+      - informácie o platbe aj **s celkovou cenou**
+  - bočný košík
+    - zoznam položiek v košíku
+    - sumár košíka aj **s celkovou cenou**
 
 Chceme zobraziť **celkovú cenu** aktuálne naplneného košíka na dvoch miestach na stránke. Tieto miesta sú ale v hierarchii komponentov naozaj vzdialené. V akutálnom kroku nákupného procesu sme na podstránke Platba a doručenie, tam chceme užívateľovi zobraziť celkovú uhrádzanú cenu. Celkovú cenu tiež zobrazujeme v bočnom košíku, ktorý užívateľ vidí počas všetkých krokov nákupného procesu.
 
