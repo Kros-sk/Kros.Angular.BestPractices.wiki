@@ -19,9 +19,9 @@ Predstavme si ukážkovú hierarchiu komponentov v nákupnom košíku nejakého 
 Vo dvoch komponentoch chceme zobraziť ten istý údaj získaný z API - celkovú cenu košíka. Jedná sa o komponenty [informácie o platbe] a [sumár košíka]. Tieto miesta sú ale v hierarchii komponentov veľmi vzdialené, jedná sa naviac o odlišné komponenty.
 
 Aké sú možnosti?
-- vypýtame si obsah košíka aj s celkovou cenou v oboch komponentoch nezávisle. Toto je neefektívne riešenie, lebo zbytočne robíme dva rovnaké requesty na backend.
-- obsah košíka s celkovou cenou získame jediným requestom v najbližšom spoločnom predkovi - [app komponent] a pomocou `@Input` parametrov postupne dostaneme túto informáciu na obe miesta. Toto riešenie má nevýhodu v tom, že kvôli prenosu informácií medzi vzdialenými komponentami máme `@Input` parametre aj na komponentoch, kde inak nemajú význam.
-- aktuálny obsah košíka môžeme udržiavať globálne v servise a komponenty môžu k nemu pristupovať injektovaním tohto servisu. Jedná sa ale o všeobecne dostupné dáta. Je dôležité nastaviť pravidlá pre prístup na ne, pre ich zmeny a oznamovanie zmien naprieč aplikáciou. Je to jedno z lepších riešení, ale má svoje úskalia... Voľne prístupný stav aplikácie je nebezpečným zdrojom problémov a neočakávaných chýb ktoré sa ťažko dohľadávanú a opakovane vyvolávajú.
+- vypýtame si celkovú cenu v oboch komponentoch nezávisle. Toto je neefektívne riešenie, pretože robíme zbytočne dva totožné requesty na backend.
+- obsah košíka s celkovou cenou získame jediným requestom v najbližšom spoločnom predkovi - [app komponent]. Tento údaj potom pomocou `@Input` parametrov dostaneme do oboch child komponentov. Toto riešenie má nevýhodu v tom, že kvôli prenosu informácií medzi vzdialenými komponentami máme `@Input` parametre aj na komponentoch, kde inak nemajú význam.
+- aktuálnu celkovú cenu môžeme udržiavať globálne v servise a komponenty môžu k tomuto údaju pristupovať injektovaním tohto servisu. Jedná sa ale o všeobecne dostupné dáta. Je dôležité nastaviť pravidlá pre prístup na ne, pre ich zmeny a oznamovanie zmien naprieč aplikáciou. Je to jedno z lepších riešení, ale má svoje úskalia... Voľne dostupný stav aplikácie je zdrojom problémov a neočakávaných chýb, ktoré sa ťažko dohľadávajú.
 
 Práca so zdieľaným stavom aplikácie potrebuje jasne dané pravidlá...
 
