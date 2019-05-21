@@ -31,7 +31,7 @@ Práca so zdieľaným stavom aplikácie potrebuje jasne dané pravidlá...
 
 ## Riešenie pomocou NgRx
 Pri riešení tejto situácie môžeme použiť NgRx. Informácie ktoré chceme uchovávať a zdieľať naprieč komponentmi v aplikácii umiestnime do State kontajnera. 
-* Ktorýkoľvek komponent z aplikácie sa môže prihlásiť na odber údajov o stave, je informovaný o jeho zmenách
-* Zmeny stavu nie je možné vykonávať priamo. Pre vykonanie zmeny stavu je potrebné vyvolať **Akciu**. Vďaka tomu sú všetky zmeny stavu pod kontrolou, vieme prečo sa konkrétna hodnota zmenila a kedy bola zmena iniciovaná.
 * Interne je stav **imutabilný**, zmeny stavu sú vykonávané **pure funkciami** so signatúrou
 `initialState -> action -> newState`
+* Ktorýkoľvek komponent z aplikácie sa môže prihlásiť na odber údajov o stave, je informovaný o jeho zmenách
+* Zmeny stavu nie je možné vykonávať priamo. Pre vykonanie zmeny stavu je potrebné vyvolať **Akciu**. Vďaka tomu sú všetky zmeny stavu pod kontrolou, vieme prečo sa konkrétna hodnota zmenila a kedy bola zmena iniciovaná.
