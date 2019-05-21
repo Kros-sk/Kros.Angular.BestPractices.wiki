@@ -1,8 +1,8 @@
-Pre state management používame knižnicu [NgRx](https://ngrx.io/). Je to momentálne najrozšírenejšia alternatíva pre prácu s Globálnym State, inšpiráciou jej bola knižnica Redux z Reactu.
+Pre state management používame knižnicu [NgRx](https://ngrx.io/). Je to momentálne najrozšírenejšia alternatíva pre prácu s Globálnym State. Inšpiráciou jej bola knižnica Redux z Reactu.
 
 ## Prečo state management a globálny state?
 Silné stránky state managementu vyniknú najmä pri práci na veľkej aplikácii s komplexnou logikou na prezentačnej vrstve.
-Zjednodušuje komunikáciu medzi komponentami, umožňuje záskanie kontroly nad previazanými operáciami nad UI.
+Zjednodušuje komunikáciu medzi komponentami, zabezpečuje kontrolu nad previazanými operáciami nad UI.
 
 Predstavme si ukážkovú hierarchiu komponentov v nákupnom košíku nejakého online obchodu. Máme položky v košíku, aktuálne máme pred sebou zobrazený 3. zo 4 krokov nákupného procesu. Stránka od nás chce výber jednej z možností platby, v bočnom paneli stránky zároveň vidíme aktuálny obsah košíka so sumarizáciou. 
 Komponenty sú teda napr. v takejto hierarchii:
