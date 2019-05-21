@@ -16,7 +16,7 @@ Predstavme si ukážkovú hierarchiu komponentov v nákupnom košíku nejakého 
     - [zoznam položiek v košíku]
     - [sumár košíka] aj **s celkovou cenou**
 
-Vo dvoch komponentoch chceme zobraziť ten istý údaj získaný z API - celkovú cenu košíka. Jedná sa o komponenty [informácie o platbe] a [sumár košíka]. Tieto miesta sú ale v hierarchii komponentov naozaj vzdialené, jedná sa naviac o odlišné komponenty.
+Vo dvoch komponentoch chceme zobraziť ten istý údaj získaný z API - celkovú cenu košíka. Jedná sa o komponenty [informácie o platbe] a [sumár košíka]. Tieto miesta sú ale v hierarchii komponentov veľmi vzdialené, jedná sa naviac o odlišné komponenty.
 
 Aké sú možnosti?
 - vypýtame si obsah košíka aj s celkovou cenou v oboch komponentoch nezávisle. Toto je neefektívne riešenie, lebo zbytočne robíme dva rovnaké requesty na backend.
